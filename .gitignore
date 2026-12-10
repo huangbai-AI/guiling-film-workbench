@@ -1,0 +1,12 @@
+# Regenerable intermediate video build artifacts
+build_rough_v1/
+build_fine_v1/
+build_cinema_v2/
+build_cinema_v3/
+
+# Local runtime review state & system caches
+review_state.json
+__pycache__/
+*.pyc
+.DS_Store
+*.log
