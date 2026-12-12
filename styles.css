@@ -208,7 +208,7 @@ body {
 
 .table-head {
   position: sticky;
-  top: 52px;
+  top: var(--topbar-h, 54px);
   z-index: 30;
   padding: 11px 16px;
   background: #1a202c;

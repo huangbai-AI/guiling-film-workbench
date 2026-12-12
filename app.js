@@ -466,6 +466,14 @@
     if (e.key === "ArrowRight") stepLightbox(1);
   });
 
+  function syncTopbarHeight() {
+    const tb = document.querySelector(".topbar");
+    if (tb) {
+      document.documentElement.style.setProperty("--topbar-h", tb.offsetHeight + "px");
+    }
+  }
+  window.addEventListener("resize", syncTopbarHeight);
+
   // Init
   loadState().then(() => {
     if (DATA.meta && DATA.meta.demoVideo) {
@@ -474,5 +482,6 @@
     }
     populateSceneFilter();
     renderTable();
+    syncTopbarHeight();
   });
 })();
