@@ -3,136 +3,62 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>分镜故事 · 视频切分 · 配乐审片工作台</title>
+  <title>《归零》分镜批改工作台</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <header class="topbar">
-    <div class="brand">
-      <div class="num-logo" id="brand-logo">1</div>
-      <div class="brand-titles">
-        <h1 id="page-title">分镜 · 切分 · 配乐审片工作台</h1>
-        <p id="page-subtitle">成片生成前故事、自然段落切分与后期配乐确认</p>
+    <div class="topbar-left">
+      <div class="logo-dot">1</div>
+      <div class="title-wrap">
+        <h1>《归零》分镜批改工作台</h1>
+        <span class="meta-stats" id="meta-stats">共 108 镜</span>
       </div>
     </div>
 
-    <nav class="nav-tabs">
-      <button class="tab-btn active" data-tab="tab-storyboard">🎬 分镜三列审核 &amp; 视频切分线</button>
-      <button class="tab-btn" data-tab="tab-bgm">🎵 后期配乐方案审核</button>
-      <button class="tab-btn" data-tab="tab-assets">🎭 角色/场景资产 &amp; 顺读剧本</button>
-    </nav>
+    <div class="topbar-center">
+      <select id="scene-filter" class="select-input" aria-label="按场次筛选">
+        <option value="all">全部场次（S01–S12）</option>
+      </select>
+      <div class="filter-pills" id="status-filters">
+        <button class="pill active" data-filter="all">全部</button>
+        <button class="pill" data-filter="revision">待改 <span id="cnt-rev">0</span></button>
+        <button class="pill" data-filter="edited">有修改/备注 <span id="cnt-edited">0</span></button>
+        <button class="pill" data-filter="pending">未审</button>
+      </div>
+    </div>
 
-    <div class="top-actions">
-      <a id="btn-demo-video" href="#" target="_blank" class="btn hidden" style="text-decoration:none;">▶ 观看静态版成片</a>
-      <span id="save-status" class="save-indicator">● 修改实时保存本地</span>
-      <button id="btn-approve-all" class="btn">全部标为通过</button>
-      <button id="btn-reset-cuts" class="btn">恢复推荐切分线</button>
-      <button id="btn-export" class="btn btn-primary">📋 复制我的审核结果</button>
+    <div class="topbar-right">
+      <a id="btn-demo-video" href="guiling_cinema_v3.mp4" target="_blank" class="btn btn-ghost">▶ 看成片</a>
+      <a href="workbench_full.html" target="_blank" class="btn btn-ghost" title="打开原完整配乐与资产视图">配乐/资产页</a>
+      <button id="btn-collapse-all" class="btn btn-ghost">全部收起提示词</button>
+      <span id="save-status" class="save-badge">● 自动保存</span>
+      <button id="btn-export" class="btn btn-primary">复制批改结果</button>
     </div>
   </header>
 
-  <main class="container">
-    <!-- TAB 1: 三列分镜表 + 自然切分横线 -->
-    <section id="tab-storyboard">
-      <div class="summary-strip" id="summary-strip"></div>
-
-      <div id="inline-video-box" class="panel-section hidden" style="margin-bottom:16px; padding:16px 20px;">
-        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:12px;">
-          <div>
-            <strong style="font-size:15px; color:#fff;">🎬 静态分镜成片在线审看（可直接对照下方 108 镜表与提示词音效逐场核对）</strong>
-          </div>
-          <div style="display:flex; align-items:center; gap:8px;">
-            <label for="demo-version-select" style="font-size:12.5px; color:var(--text-muted);">切换版本：</label>
-            <select id="demo-version-select" style="background:#0d121a; color:#f8fafc; border:1px solid var(--border); border-radius:6px; padding:5px 10px; font-size:13px;"></select>
-          </div>
-        </div>
-        <div style="display:flex; justify-content:center; background:#05070a; border-radius:8px; overflow:hidden;">
-          <video id="inline-demo-player" controls preload="metadata" style="width:100%; max-width:860px; max-height:520px; display:block;"></video>
-        </div>
+  <main class="main-wrap">
+    <div class="table-shell">
+      <div class="table-head">
+        <div>第一列：截图</div>
+        <div>第二列：台词</div>
+        <div>第三列：画面描述</div>
+        <div>第四列：更精细的提示词（默认收起）</div>
+        <div>第五列：备注 / 批改</div>
       </div>
-
-      <div class="notice-banner">
-        <div>
-          <strong>审核操作提示：</strong>
-          ① 黄色虚线横栏即<strong>「视频生成切分分割线」</strong>（按片头卡点、昼夜切换与情绪自然断开，不硬凑单段上限时长；鼠标移到任意两镜之间可<strong>随时新增或取消切分横线</strong>）；
-          ② 第二列描述/台词、第三列提示词均可直接点击修改并自动保存；
-          ③ 每一镜右上角可切换对比<strong>「1080P 单镜图 / 原对照图」</strong>。
-        </div>
-        <div style="display:flex; gap:8px;">
-          <button id="btn-global-img-mode" class="mini-btn">切换全表图片：当前为 1080P 单镜</button>
-        </div>
-      </div>
-
-      <div class="segment-bar" id="segment-bar"></div>
-
-      <div class="sb-table-wrap">
-        <div class="sb-thead">
-          <div>第一列：分镜单张图（点击放大）</div>
-          <div>第二列：简单的描述 &amp; 单镜审核</div>
-          <div>第三列：视频生成提示词（已内嵌原生对白/旁白＋具体音效种类时机与强弱，配乐后期铺）</div>
-        </div>
-        <div id="sb-tbody"></div>
-      </div>
-    </section>
-
-    <!-- TAB 2: 后期配乐审核 -->
-    <section id="tab-bgm" class="hidden">
-      <div class="panel-section">
-        <h2>🎵 为什么配乐建议后期统一铺？</h2>
-        <p id="bgm-core-principle" style="color:var(--text-muted); font-size:13.5px; line-height:1.7;"></p>
-      </div>
-
-      <div class="panel-section">
-        <h2>🎧 配乐与拟音音效试听曲库</h2>
-        <div id="bgm-tracks-list" class="bgm-tracks-grid"></div>
-      </div>
-
-      <div class="panel-section">
-        <h2>🧭 整片配乐方案选择</h2>
-        <div id="bgm-options-list" class="bgm-options-grid"></div>
-        <div style="margin-top:14px;">
-          <label for="bgm-note" style="display:block; font-size:12.5px; color:var(--text-muted); margin-bottom:6px;">配乐补充意见（音量、曲风、静音卡点微调等）：</label>
-          <textarea id="bgm-note" class="shot-textarea" rows="3" placeholder="例如：哪一段音乐想再克制一点、哪里想彻底留白静音..."></textarea>
-        </div>
-      </div>
-
-      <div class="panel-section">
-        <h2>⏱️ 分段配乐铺设与静音留白卡点表</h2>
-        <table class="cue-table">
-          <thead>
-            <tr>
-              <th style="width:24%;">段落范围</th>
-              <th style="width:32%;">音乐铺设策略</th>
-              <th style="width:44%;">关键静音留白 / 情绪反差卡点设计</th>
-            </tr>
-          </thead>
-          <tbody id="bgm-cue-tbody"></tbody>
-        </table>
-      </div>
-    </section>
-
-    <!-- TAB 3: 角色/场景资产 & 纯台词顺读 -->
-    <section id="tab-assets" class="hidden">
-      <div class="panel-section">
-        <h2>🎭 核心角色资产与空场景资产</h2>
-        <p id="assets-intro" style="color:var(--text-muted); font-size:13px; margin-top:4px;">
-          生成视频时优先使用「左高清大脸＋右遮脸三视图」角色资产图与「完全无人空场景图」，并用文字描述镜头与动作，不把分镜图塞作首尾帧。
-        </p>
-        <div id="assets-grid" class="assets-grid"></div>
-      </div>
-
-      <div class="panel-section">
-        <h2 id="clean-script-title">📜 完整剧本纯台词顺读版（方便一口气核对故事气口）</h2>
-        <div id="clean-script-read" style="background:#0d121a; border:1px solid var(--border); border-radius:10px; padding:18px 22px; font-size:14.5px; line-height:1.85;"></div>
-      </div>
-    </section>
+      <div id="storyboard-list" class="table-body"></div>
+    </div>
   </main>
 
-  <!-- Lightbox -->
-  <div id="lightbox" class="lightbox">
-    <button class="lightbox-close" id="lightbox-close">✕</button>
-    <img id="lightbox-img" src="" alt="放大预览" />
-    <div class="lightbox-caption" id="lightbox-caption"></div>
+  <!-- 点击截图放大预览 -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button id="lb-close" class="lb-close" aria-label="关闭">✕</button>
+    <button id="lb-prev" class="lb-nav lb-prev" aria-label="上一镜">‹</button>
+    <div class="lb-stage">
+      <img id="lb-img" src="" alt="分镜大图" />
+      <div id="lb-caption" class="lb-caption"></div>
+    </div>
+    <button id="lb-next" class="lb-nav lb-next" aria-label="下一镜">›</button>
   </div>
 
   <script src="data.js"></script>
