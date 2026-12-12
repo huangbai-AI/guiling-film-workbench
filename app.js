@@ -115,6 +115,8 @@
   }
 
   function getImgSrc(id) {
+    const s = DATA.shots.find((x) => x.id === id);
+    if (s && s.img) return s.img;
     return `assets/frames_fine/fshot_${String(id).padStart(3, "0")}.jpg`;
   }
 
