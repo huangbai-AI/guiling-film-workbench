@@ -1,0 +1,1678 @@
+{
+  "total_dur": 290.933,
+  "total_shots": 120,
+  "beat_times": {
+    "S01": [
+      0.0,
+      24.033
+    ],
+    "title": [
+      24.033,
+      26.933
+    ],
+    "s02_est": [
+      26.933,
+      28.733
+    ],
+    "s02_bA": [
+      28.733,
+      31.667
+    ],
+    "s02_gB": [
+      31.667,
+      33.5
+    ],
+    "s02_gC": [
+      33.5,
+      35.433
+    ],
+    "s02_gD": [
+      35.433,
+      37.733
+    ],
+    "s02_fake": [
+      37.733,
+      41.1
+    ],
+    "s02_7yr": [
+      41.1,
+      44.3
+    ],
+    "s02_fade": [
+      44.3,
+      47.433
+    ],
+    "s03_mom1": [
+      47.433,
+      50.267
+    ],
+    "s03_grow": [
+      50.267,
+      54.667
+    ],
+    "s03_mhi": [
+      54.667,
+      57.133
+    ],
+    "s03_eat": [
+      57.133,
+      62.0
+    ],
+    "s03_mln": [
+      62.0,
+      65.867
+    ],
+    "s03_enj": [
+      65.867,
+      68.467
+    ],
+    "s03_glnc": [
+      68.467,
+      71.467
+    ],
+    "s04_brg": [
+      71.467,
+      73.6
+    ],
+    "s04_bulA": [
+      73.6,
+      77.7
+    ],
+    "s04_bulB": [
+      77.7,
+      81.6
+    ],
+    "s04_cry": [
+      81.6,
+      83.6
+    ],
+    "s04_mhug": [
+      83.6,
+      89.7
+    ],
+    "s04_shdw": [
+      89.7,
+      93.9
+    ],
+    "s05_brg": [
+      93.9,
+      97.133
+    ],
+    "s05_weep": [
+      97.133,
+      107.133
+    ],
+    "s06_dunn": [
+      107.133,
+      110.333
+    ],
+    "s06_scrm": [
+      110.333,
+      114.733
+    ],
+    "s06_h1": [
+      114.733,
+      118.633
+    ],
+    "s06_h2": [
+      118.633,
+      122.433
+    ],
+    "s06_step": [
+      122.433,
+      126.7
+    ],
+    "s06_14b": [
+      126.7,
+      135.567
+    ],
+    "s07_brg": [
+      135.567,
+      139.567
+    ],
+    "s07_may1": [
+      139.567,
+      141.433
+    ],
+    "s07_may2": [
+      141.433,
+      144.833
+    ],
+    "s07_sqM": [
+      144.833,
+      147.467
+    ],
+    "s07_sqF": [
+      147.467,
+      149.833
+    ],
+    "s07_hate": [
+      149.833,
+      154.8
+    ],
+    "s07_flee": [
+      154.8,
+      157.1
+    ],
+    "s07_mrun": [
+      157.1,
+      158.133
+    ],
+    "s07_m1": [
+      158.133,
+      164.967
+    ],
+    "s08_brg": [
+      164.967,
+      172.533
+    ],
+    "s08_th1": [
+      172.533,
+      174.567
+    ],
+    "s08_nod": [
+      174.567,
+      176.367
+    ],
+    "s08_two1": [
+      176.367,
+      179.267
+    ],
+    "s08_like": [
+      179.267,
+      181.933
+    ],
+    "s08_ball": [
+      181.933,
+      184.867
+    ],
+    "s08_thx": [
+      184.867,
+      185.767
+    ],
+    "s08_hold": [
+      185.767,
+      188.1
+    ],
+    "s09_brg": [
+      188.1,
+      191.767
+    ],
+    "s09_box": [
+      191.767,
+      193.467
+    ],
+    "s09_mpan": [
+      193.467,
+      198.133
+    ],
+    "s09_hurt": [
+      198.133,
+      201.933
+    ],
+    "s09_knk": [
+      201.933,
+      203.833
+    ],
+    "s09_hug": [
+      203.833,
+      206.333
+    ],
+    "s09_gulp": [
+      206.333,
+      209.633
+    ],
+    "s09_gone": [
+      209.633,
+      213.333
+    ],
+    "s10_slam": [
+      213.333,
+      216.633
+    ],
+    "s10_fake": [
+      216.633,
+      220.533
+    ],
+    "s10_yell": [
+      220.533,
+      226.633
+    ],
+    "s10_red0": [
+      226.633,
+      232.133
+    ],
+    "s10_sry": [
+      232.133,
+      238.333
+    ],
+    "s10_hug": [
+      238.333,
+      241.433
+    ],
+    "s11_bed": [
+      241.433,
+      245.033
+    ],
+    "s11_grf": [
+      245.033,
+      249.733
+    ],
+    "s11_st1": [
+      249.733,
+      252.8
+    ],
+    "s11_ctr": [
+      252.8,
+      256.4
+    ],
+    "s11_tod": [
+      256.4,
+      262.867
+    ],
+    "s12_eat": [
+      262.867,
+      265.633
+    ],
+    "s12_echo": [
+      265.633,
+      270.667
+    ],
+    "s12_chr": [
+      270.667,
+      278.533
+    ],
+    "s12_rush": [
+      278.533,
+      281.533
+    ],
+    "s12_mon": [
+      281.533,
+      284.733
+    ],
+    "s12_smil": [
+      284.733,
+      287.433
+    ],
+    "blk_hold": [
+      287.433,
+      288.533
+    ],
+    "end": [
+      288.533,
+      290.933
+    ]
+  },
+  "slides": [
+    {
+      "slide_idx": 0,
+      "beat": "S01",
+      "shot": 1,
+      "badge": "S01 · 镜001",
+      "motion": null,
+      "t0": 0.0,
+      "t1": 2.2,
+      "dur": 2.2
+    },
+    {
+      "slide_idx": 1,
+      "beat": "S01",
+      "shot": 2,
+      "badge": "S01 · 镜002",
+      "motion": null,
+      "t0": 2.2,
+      "t1": 4.3,
+      "dur": 2.1
+    },
+    {
+      "slide_idx": 2,
+      "beat": "S01",
+      "shot": 3,
+      "badge": "S01 · 镜003",
+      "motion": null,
+      "t0": 4.3,
+      "t1": 7.2,
+      "dur": 2.9
+    },
+    {
+      "slide_idx": 3,
+      "beat": "S01",
+      "shot": 4,
+      "badge": "S01 · 镜004",
+      "motion": null,
+      "t0": 7.2,
+      "t1": 10.0,
+      "dur": 2.8
+    },
+    {
+      "slide_idx": 4,
+      "beat": "S01",
+      "shot": 5,
+      "badge": "S01 · 镜005",
+      "motion": null,
+      "t0": 10.0,
+      "t1": 11.2,
+      "dur": 1.2
+    },
+    {
+      "slide_idx": 5,
+      "beat": "S01",
+      "shot": 6,
+      "badge": "S01 · 镜006",
+      "motion": null,
+      "t0": 11.2,
+      "t1": 13.0,
+      "dur": 1.8
+    },
+    {
+      "slide_idx": 6,
+      "beat": "S01",
+      "shot": 7,
+      "badge": "S01 · 镜007",
+      "motion": null,
+      "t0": 13.0,
+      "t1": 14.2,
+      "dur": 1.2
+    },
+    {
+      "slide_idx": 7,
+      "beat": "S01",
+      "shot": 8,
+      "badge": "S01 · 镜008",
+      "motion": null,
+      "t0": 14.2,
+      "t1": 16.8,
+      "dur": 2.6
+    },
+    {
+      "slide_idx": 8,
+      "beat": "S01",
+      "shot": 9,
+      "badge": "S01 · 镜009",
+      "motion": null,
+      "t0": 16.8,
+      "t1": 19.8,
+      "dur": 3.0
+    },
+    {
+      "slide_idx": 9,
+      "beat": "S01",
+      "shot": 10,
+      "badge": "S01 · 镜010",
+      "motion": "in_soft",
+      "t0": 19.8,
+      "t1": 24.033,
+      "dur": 4.233
+    },
+    {
+      "slide_idx": 10,
+      "beat": "title",
+      "shot": "title",
+      "badge": null,
+      "motion": null,
+      "t0": 24.033,
+      "t1": 26.933,
+      "dur": 2.9
+    },
+    {
+      "slide_idx": 11,
+      "beat": "s02_est",
+      "shot": 11,
+      "badge": "S02 · 镜011",
+      "motion": null,
+      "t0": 26.933,
+      "t1": 28.733,
+      "dur": 1.8
+    },
+    {
+      "slide_idx": 12,
+      "beat": "s02_bA",
+      "shot": "v4_012b_whip_praise",
+      "badge": "S02 · 镜012",
+      "motion": null,
+      "t0": 28.733,
+      "t1": 29.833,
+      "dur": 1.1
+    },
+    {
+      "slide_idx": 13,
+      "beat": "s02_bA",
+      "shot": 12,
+      "badge": "S02 · 镜013",
+      "motion": null,
+      "t0": 29.833,
+      "t1": 30.833,
+      "dur": 1.0
+    },
+    {
+      "slide_idx": 14,
+      "beat": "s02_bA",
+      "shot": "v4_012b_whip_praise",
+      "badge": "S02 · 镜012",
+      "motion": null,
+      "t0": 30.833,
+      "t1": 31.667,
+      "dur": 0.833
+    },
+    {
+      "slide_idx": 15,
+      "beat": "s02_gB",
+      "shot": 12,
+      "badge": "S02 · 镜013",
+      "motion": null,
+      "t0": 31.667,
+      "t1": 32.633,
+      "dur": 0.967
+    },
+    {
+      "slide_idx": 16,
+      "beat": "s02_gB",
+      "shot": "v4_012b_whip_praise",
+      "badge": "S02 · 镜012",
+      "motion": null,
+      "t0": 32.633,
+      "t1": 33.5,
+      "dur": 0.867
+    },
+    {
+      "slide_idx": 17,
+      "beat": "s02_gC",
+      "shot": 13,
+      "badge": "S02 · 镜014",
+      "motion": null,
+      "t0": 33.5,
+      "t1": 34.567,
+      "dur": 1.067
+    },
+    {
+      "slide_idx": 18,
+      "beat": "s02_gC",
+      "shot": "v4_012b_whip_praise",
+      "badge": "S02 · 镜012",
+      "motion": null,
+      "t0": 34.567,
+      "t1": 35.433,
+      "dur": 0.867
+    },
+    {
+      "slide_idx": 19,
+      "beat": "s02_gD",
+      "shot": 13,
+      "badge": "S02 · 镜014",
+      "motion": null,
+      "t0": 35.433,
+      "t1": 36.733,
+      "dur": 1.3
+    },
+    {
+      "slide_idx": 20,
+      "beat": "s02_gD",
+      "shot": "v4_012b_whip_praise",
+      "badge": "S02 · 镜012",
+      "motion": null,
+      "t0": 36.733,
+      "t1": 37.733,
+      "dur": 1.0
+    },
+    {
+      "slide_idx": 21,
+      "beat": "s02_fake",
+      "shot": 14,
+      "badge": "S02 · 镜015",
+      "motion": null,
+      "t0": 37.733,
+      "t1": 38.4,
+      "dur": 0.667
+    },
+    {
+      "slide_idx": 22,
+      "beat": "s02_fake",
+      "shot": 14,
+      "badge": "S02 · 镜015",
+      "motion": null,
+      "t0": 38.4,
+      "t1": 41.1,
+      "dur": 2.7
+    },
+    {
+      "slide_idx": 23,
+      "beat": "s02_7yr",
+      "shot": 15,
+      "badge": "S02 · 镜016",
+      "motion": null,
+      "t0": 41.1,
+      "t1": 44.3,
+      "dur": 3.2
+    },
+    {
+      "slide_idx": 24,
+      "beat": "s02_fade",
+      "shot": 16,
+      "badge": "S02 · 镜017",
+      "motion": null,
+      "t0": 44.3,
+      "t1": 45.233,
+      "dur": 0.933
+    },
+    {
+      "slide_idx": 25,
+      "beat": "s02_fade",
+      "shot": "v4_016b_fade_alone_dusk",
+      "badge": "S02 · 镜018",
+      "motion": "in_soft",
+      "t0": 45.233,
+      "t1": 46.6,
+      "dur": 1.367
+    },
+    {
+      "slide_idx": 26,
+      "beat": "s02_fade",
+      "shot": "v4_017b_matchcut_yellow1",
+      "badge": "S02 · 镜019",
+      "motion": null,
+      "t0": 46.6,
+      "t1": 47.433,
+      "dur": 0.833
+    },
+    {
+      "slide_idx": 27,
+      "beat": "s03_mom1",
+      "shot": 19,
+      "badge": "S03 · 镜020",
+      "motion": null,
+      "t0": 47.433,
+      "t1": 50.267,
+      "dur": 2.833
+    },
+    {
+      "slide_idx": 28,
+      "beat": "s03_grow",
+      "shot": 20,
+      "badge": "S03 · 镜021",
+      "motion": null,
+      "t0": 50.267,
+      "t1": 53.433,
+      "dur": 3.167
+    },
+    {
+      "slide_idx": 29,
+      "beat": "s03_grow",
+      "shot": 21,
+      "badge": "S03 · 镜022",
+      "motion": null,
+      "t0": 53.433,
+      "t1": 54.667,
+      "dur": 1.233
+    },
+    {
+      "slide_idx": 30,
+      "beat": "s03_mhi",
+      "shot": "v4_022_rich_dinner",
+      "badge": "S03 · 镜023",
+      "motion": null,
+      "t0": 54.667,
+      "t1": 57.133,
+      "dur": 2.467
+    },
+    {
+      "slide_idx": 31,
+      "beat": "s03_eat",
+      "shot": "v5_024_eating_dinner",
+      "badge": "S03 · 镜024",
+      "motion": null,
+      "t0": 57.133,
+      "t1": 58.4,
+      "dur": 1.267
+    },
+    {
+      "slide_idx": 32,
+      "beat": "s03_eat",
+      "shot": "v5_025_finished_last_meatball",
+      "badge": "S03 · 镜025",
+      "motion": null,
+      "t0": 58.4,
+      "t1": 60.067,
+      "dur": 1.667
+    },
+    {
+      "slide_idx": 33,
+      "beat": "s03_eat",
+      "shot": "v5_026_stare_last_meatball",
+      "badge": "S03 · 镜026",
+      "motion": null,
+      "t0": 60.067,
+      "t1": 62.0,
+      "dur": 1.933
+    },
+    {
+      "slide_idx": 34,
+      "beat": "s03_mln",
+      "shot": 26,
+      "badge": "S03 · 镜027",
+      "motion": null,
+      "t0": 62.0,
+      "t1": 65.867,
+      "dur": 3.867
+    },
+    {
+      "slide_idx": 35,
+      "beat": "s03_enj",
+      "shot": "v4_027_enjoy_meatball",
+      "badge": "S03 · 镜028",
+      "motion": "in_soft",
+      "t0": 65.867,
+      "t1": 68.467,
+      "dur": 2.6
+    },
+    {
+      "slide_idx": 36,
+      "beat": "s03_glnc",
+      "shot": 28,
+      "badge": "S03 · 镜029",
+      "motion": "in_soft",
+      "t0": 68.467,
+      "t1": 70.4,
+      "dur": 1.933
+    },
+    {
+      "slide_idx": 37,
+      "beat": "s03_glnc",
+      "shot": 28,
+      "badge": "S03 · 镜029",
+      "motion": null,
+      "t0": 70.4,
+      "t1": 71.467,
+      "dur": 1.067
+    },
+    {
+      "slide_idx": 38,
+      "beat": "s04_brg",
+      "shot": 29,
+      "badge": "S04 · 镜030",
+      "motion": null,
+      "t0": 71.467,
+      "t1": 73.6,
+      "dur": 2.133
+    },
+    {
+      "slide_idx": 39,
+      "beat": "s04_bulA",
+      "shot": 30,
+      "badge": "S04 · 镜031",
+      "motion": null,
+      "t0": 73.6,
+      "t1": 76.567,
+      "dur": 2.967
+    },
+    {
+      "slide_idx": 40,
+      "beat": "s04_bulA",
+      "shot": 31,
+      "badge": "S04 · 镜032",
+      "motion": null,
+      "t0": 76.567,
+      "t1": 77.7,
+      "dur": 1.133
+    },
+    {
+      "slide_idx": 41,
+      "beat": "s04_bulB",
+      "shot": 32,
+      "badge": "S04 · 镜033",
+      "motion": null,
+      "t0": 77.7,
+      "t1": 81.6,
+      "dur": 3.9
+    },
+    {
+      "slide_idx": 42,
+      "beat": "s04_cry",
+      "shot": 33,
+      "badge": "S04 · 镜034",
+      "motion": null,
+      "t0": 81.6,
+      "t1": 83.6,
+      "dur": 2.0
+    },
+    {
+      "slide_idx": 43,
+      "beat": "s04_mhug",
+      "shot": 34,
+      "badge": "S04 · 镜035",
+      "motion": "in_soft",
+      "t0": 83.6,
+      "t1": 89.7,
+      "dur": 6.1
+    },
+    {
+      "slide_idx": 44,
+      "beat": "s04_shdw",
+      "shot": 35,
+      "badge": "S04 · 镜036",
+      "motion": "out_soft",
+      "t0": 89.7,
+      "t1": 93.9,
+      "dur": 4.2
+    },
+    {
+      "slide_idx": 45,
+      "beat": "s05_brg",
+      "shot": 36,
+      "badge": "S05 · 镜037",
+      "motion": null,
+      "t0": 93.9,
+      "t1": 95.7,
+      "dur": 1.8
+    },
+    {
+      "slide_idx": 46,
+      "beat": "s05_brg",
+      "shot": 37,
+      "badge": "S05 · 镜038",
+      "motion": null,
+      "t0": 95.7,
+      "t1": 97.133,
+      "dur": 1.433
+    },
+    {
+      "slide_idx": 47,
+      "beat": "s05_weep",
+      "shot": 38,
+      "badge": "S05 · 镜039",
+      "motion": null,
+      "t0": 97.133,
+      "t1": 99.033,
+      "dur": 1.9
+    },
+    {
+      "slide_idx": 48,
+      "beat": "s05_weep",
+      "shot": 39,
+      "badge": "S05 · 镜040",
+      "motion": null,
+      "t0": 99.033,
+      "t1": 100.167,
+      "dur": 1.133
+    },
+    {
+      "slide_idx": 49,
+      "beat": "s05_weep",
+      "shot": 40,
+      "badge": "S05 · 镜041",
+      "motion": "in_soft",
+      "t0": 100.167,
+      "t1": 102.867,
+      "dur": 2.7
+    },
+    {
+      "slide_idx": 50,
+      "beat": "s05_weep",
+      "shot": 41,
+      "badge": "S05 · 镜042",
+      "motion": null,
+      "t0": 102.867,
+      "t1": 103.933,
+      "dur": 1.067
+    },
+    {
+      "slide_idx": 51,
+      "beat": "s05_weep",
+      "shot": "v4_042_pullout_street",
+      "badge": "S05 · 镜043",
+      "motion": "out_med",
+      "t0": 103.933,
+      "t1": 107.133,
+      "dur": 3.2
+    },
+    {
+      "slide_idx": 52,
+      "beat": "s06_dunn",
+      "shot": 44,
+      "badge": "S06 · 镜044",
+      "motion": null,
+      "t0": 107.133,
+      "t1": 110.333,
+      "dur": 3.2
+    },
+    {
+      "slide_idx": 53,
+      "beat": "s06_scrm",
+      "shot": 45,
+      "badge": "S06 · 镜045",
+      "motion": null,
+      "t0": 110.333,
+      "t1": 112.333,
+      "dur": 2.0
+    },
+    {
+      "slide_idx": 54,
+      "beat": "s06_scrm",
+      "shot": "v4_046_woman_scream0",
+      "badge": "S06 · 镜046",
+      "motion": null,
+      "t0": 112.333,
+      "t1": 113.667,
+      "dur": 1.333
+    },
+    {
+      "slide_idx": 55,
+      "beat": "s06_scrm",
+      "shot": 46,
+      "badge": "S06 · 镜047",
+      "motion": null,
+      "t0": 113.667,
+      "t1": 114.733,
+      "dur": 1.067
+    },
+    {
+      "slide_idx": 56,
+      "beat": "s06_h1",
+      "shot": "v4_047_home_window_look",
+      "badge": "S06 · 镜048",
+      "motion": null,
+      "t0": 114.733,
+      "t1": 115.667,
+      "dur": 0.933
+    },
+    {
+      "slide_idx": 57,
+      "beat": "s06_h1",
+      "shot": "v4_047_home_window_look",
+      "badge": "S06 · 镜048",
+      "motion": "in_soft",
+      "t0": 115.667,
+      "t1": 118.633,
+      "dur": 2.967
+    },
+    {
+      "slide_idx": 58,
+      "beat": "s06_h2",
+      "shot": "v4_047_home_window_look",
+      "badge": "S06 · 镜048",
+      "motion": null,
+      "t0": 118.633,
+      "t1": 122.433,
+      "dur": 3.8
+    },
+    {
+      "slide_idx": 59,
+      "beat": "s06_step",
+      "shot": 48,
+      "badge": "S06 · 镜049",
+      "motion": "in_soft",
+      "t0": 122.433,
+      "t1": 124.833,
+      "dur": 2.4
+    },
+    {
+      "slide_idx": 60,
+      "beat": "s06_step",
+      "shot": "v5_050_shadow_walk_smooth",
+      "badge": "S06 · 镜050",
+      "motion": null,
+      "t0": 124.833,
+      "t1": 125.833,
+      "dur": 1.0
+    },
+    {
+      "slide_idx": 61,
+      "beat": "s06_step",
+      "shot": 50,
+      "badge": "S06 · 镜051",
+      "motion": null,
+      "t0": 125.833,
+      "t1": 126.7,
+      "dur": 0.867
+    },
+    {
+      "slide_idx": 62,
+      "beat": "s06_14b",
+      "shot": 51,
+      "badge": "S06 · 镜052",
+      "motion": null,
+      "t0": 126.7,
+      "t1": 130.7,
+      "dur": 4.0
+    },
+    {
+      "slide_idx": 63,
+      "beat": "s06_14b",
+      "shot": 52,
+      "badge": "S06 · 镜053",
+      "motion": "in_soft",
+      "t0": 130.7,
+      "t1": 135.567,
+      "dur": 4.867
+    },
+    {
+      "slide_idx": 64,
+      "beat": "s07_brg",
+      "shot": 53,
+      "badge": "S07 · 镜054",
+      "motion": null,
+      "t0": 135.567,
+      "t1": 139.567,
+      "dur": 4.0
+    },
+    {
+      "slide_idx": 65,
+      "beat": "s07_may1",
+      "shot": 54,
+      "badge": "S07 · 镜055",
+      "motion": null,
+      "t0": 139.567,
+      "t1": 141.433,
+      "dur": 1.867
+    },
+    {
+      "slide_idx": 66,
+      "beat": "s07_may2",
+      "shot": 55,
+      "badge": "S07 · 镜056",
+      "motion": null,
+      "t0": 141.433,
+      "t1": 143.333,
+      "dur": 1.9
+    },
+    {
+      "slide_idx": 67,
+      "beat": "s07_may2",
+      "shot": 54,
+      "badge": "S07 · 镜055",
+      "motion": null,
+      "t0": 143.333,
+      "t1": 144.833,
+      "dur": 1.5
+    },
+    {
+      "slide_idx": 68,
+      "beat": "s07_sqM",
+      "shot": 56,
+      "badge": "S07 · 镜057",
+      "motion": null,
+      "t0": 144.833,
+      "t1": 147.467,
+      "dur": 2.633
+    },
+    {
+      "slide_idx": 69,
+      "beat": "s07_sqF",
+      "shot": 57,
+      "badge": "S07 · 镜058",
+      "motion": null,
+      "t0": 147.467,
+      "t1": 149.833,
+      "dur": 2.367
+    },
+    {
+      "slide_idx": 70,
+      "beat": "s07_hate",
+      "shot": 57,
+      "badge": "S07 · 镜058",
+      "motion": null,
+      "t0": 149.833,
+      "t1": 152.233,
+      "dur": 2.4
+    },
+    {
+      "slide_idx": 71,
+      "beat": "s07_hate",
+      "shot": 58,
+      "badge": "S07 · 镜059",
+      "motion": null,
+      "t0": 152.233,
+      "t1": 153.933,
+      "dur": 1.7
+    },
+    {
+      "slide_idx": 72,
+      "beat": "s07_hate",
+      "shot": 59,
+      "badge": "S07 · 镜060",
+      "motion": null,
+      "t0": 153.933,
+      "t1": 154.8,
+      "dur": 0.867
+    },
+    {
+      "slide_idx": 73,
+      "beat": "s07_flee",
+      "shot": "v4_060b_square_chaos_wide",
+      "badge": "S07 · 镜061",
+      "motion": null,
+      "t0": 154.8,
+      "t1": 155.7,
+      "dur": 0.9
+    },
+    {
+      "slide_idx": 74,
+      "beat": "s07_flee",
+      "shot": 60,
+      "badge": "S07 · 镜062",
+      "motion": null,
+      "t0": 155.7,
+      "t1": 156.4,
+      "dur": 0.7
+    },
+    {
+      "slide_idx": 75,
+      "beat": "s07_flee",
+      "shot": "v4_060b_square_chaos_wide",
+      "badge": "S07 · 镜061",
+      "motion": null,
+      "t0": 156.4,
+      "t1": 157.1,
+      "dur": 0.7
+    },
+    {
+      "slide_idx": 76,
+      "beat": "s07_mrun",
+      "shot": 61,
+      "badge": "S07 · 镜063",
+      "motion": null,
+      "t0": 157.1,
+      "t1": 158.133,
+      "dur": 1.033
+    },
+    {
+      "slide_idx": 77,
+      "beat": "s07_m1",
+      "shot": "v4_062_mom_run_1",
+      "badge": "S07 · 镜064",
+      "motion": "in_soft",
+      "t0": 158.133,
+      "t1": 164.967,
+      "dur": 6.833
+    },
+    {
+      "slide_idx": 78,
+      "beat": "s08_brg",
+      "shot": 63,
+      "badge": "S08 · 镜065",
+      "motion": null,
+      "t0": 164.967,
+      "t1": 168.3,
+      "dur": 3.333
+    },
+    {
+      "slide_idx": 79,
+      "beat": "s08_brg",
+      "shot": 64,
+      "badge": "S08 · 镜066",
+      "motion": null,
+      "t0": 168.3,
+      "t1": 172.533,
+      "dur": 4.233
+    },
+    {
+      "slide_idx": 80,
+      "beat": "s08_th1",
+      "shot": 65,
+      "badge": "S08 · 镜067",
+      "motion": null,
+      "t0": 172.533,
+      "t1": 173.533,
+      "dur": 1.0
+    },
+    {
+      "slide_idx": 81,
+      "beat": "s08_th1",
+      "shot": 66,
+      "badge": "S08 · 镜068",
+      "motion": null,
+      "t0": 173.533,
+      "t1": 174.567,
+      "dur": 1.033
+    },
+    {
+      "slide_idx": 82,
+      "beat": "s08_nod",
+      "shot": 67,
+      "badge": "S08 · 镜069",
+      "motion": null,
+      "t0": 174.567,
+      "t1": 176.367,
+      "dur": 1.8
+    },
+    {
+      "slide_idx": 83,
+      "beat": "s08_two1",
+      "shot": 68,
+      "badge": "S08 · 镜070",
+      "motion": null,
+      "t0": 176.367,
+      "t1": 178.333,
+      "dur": 1.967
+    },
+    {
+      "slide_idx": 84,
+      "beat": "s08_two1",
+      "shot": 69,
+      "badge": "S08 · 镜071",
+      "motion": null,
+      "t0": 178.333,
+      "t1": 179.267,
+      "dur": 0.933
+    },
+    {
+      "slide_idx": 85,
+      "beat": "s08_like",
+      "shot": 70,
+      "badge": "S08 · 镜072",
+      "motion": null,
+      "t0": 179.267,
+      "t1": 181.933,
+      "dur": 2.667
+    },
+    {
+      "slide_idx": 86,
+      "beat": "s08_ball",
+      "shot": 71,
+      "badge": "S08 · 镜073",
+      "motion": null,
+      "t0": 181.933,
+      "t1": 184.867,
+      "dur": 2.933
+    },
+    {
+      "slide_idx": 87,
+      "beat": "s08_thx",
+      "shot": 72,
+      "badge": "S08 · 镜074",
+      "motion": null,
+      "t0": 184.867,
+      "t1": 185.767,
+      "dur": 0.9
+    },
+    {
+      "slide_idx": 88,
+      "beat": "s08_hold",
+      "shot": 72,
+      "badge": "S08 · 镜074",
+      "motion": "in_soft",
+      "t0": 185.767,
+      "t1": 188.1,
+      "dur": 2.333
+    },
+    {
+      "slide_idx": 89,
+      "beat": "s09_brg",
+      "shot": 73,
+      "badge": "S09 · 镜075",
+      "motion": null,
+      "t0": 188.1,
+      "t1": 191.767,
+      "dur": 3.667
+    },
+    {
+      "slide_idx": 90,
+      "beat": "s09_box",
+      "shot": 74,
+      "badge": "S09 · 镜076",
+      "motion": null,
+      "t0": 191.767,
+      "t1": 193.467,
+      "dur": 1.7
+    },
+    {
+      "slide_idx": 91,
+      "beat": "s09_mpan",
+      "shot": 75,
+      "badge": "S09 · 镜077",
+      "motion": null,
+      "t0": 193.467,
+      "t1": 194.733,
+      "dur": 1.267
+    },
+    {
+      "slide_idx": 92,
+      "beat": "s09_mpan",
+      "shot": 76,
+      "badge": "S09 · 镜078",
+      "motion": null,
+      "t0": 194.733,
+      "t1": 196.867,
+      "dur": 2.133
+    },
+    {
+      "slide_idx": 93,
+      "beat": "s09_mpan",
+      "shot": 77,
+      "badge": "S09 · 镜079",
+      "motion": null,
+      "t0": 196.867,
+      "t1": 198.133,
+      "dur": 1.267
+    },
+    {
+      "slide_idx": 94,
+      "beat": "s09_hurt",
+      "shot": 78,
+      "badge": "S09 · 镜080",
+      "motion": null,
+      "t0": 198.133,
+      "t1": 201.933,
+      "dur": 3.8
+    },
+    {
+      "slide_idx": 95,
+      "beat": "s09_knk",
+      "shot": "v4_079_theo_knock_door",
+      "badge": "S09 · 镜081",
+      "motion": null,
+      "t0": 201.933,
+      "t1": 203.833,
+      "dur": 1.9
+    },
+    {
+      "slide_idx": 96,
+      "beat": "s09_hug",
+      "shot": "v4_080_mom_hug_dazed",
+      "badge": "S09 · 镜082",
+      "motion": "in_soft",
+      "t0": 203.833,
+      "t1": 206.333,
+      "dur": 2.5
+    },
+    {
+      "slide_idx": 97,
+      "beat": "s09_gulp",
+      "shot": 81,
+      "badge": "S09 · 镜083",
+      "motion": "in_soft",
+      "t0": 206.333,
+      "t1": 209.633,
+      "dur": 3.3
+    },
+    {
+      "slide_idx": 98,
+      "beat": "s09_gone",
+      "shot": 82,
+      "badge": "S09 · 镜084",
+      "motion": null,
+      "t0": 209.633,
+      "t1": 210.833,
+      "dur": 1.2
+    },
+    {
+      "slide_idx": 99,
+      "beat": "s09_gone",
+      "shot": 83,
+      "badge": "S09 · 镜085",
+      "motion": null,
+      "t0": 210.833,
+      "t1": 213.333,
+      "dur": 2.5
+    },
+    {
+      "slide_idx": 100,
+      "beat": "s10_slam",
+      "shot": 84,
+      "badge": "S10 · 镜086",
+      "motion": null,
+      "t0": 213.333,
+      "t1": 214.333,
+      "dur": 1.0
+    },
+    {
+      "slide_idx": 101,
+      "beat": "s10_slam",
+      "shot": 85,
+      "badge": "S10 · 镜087",
+      "motion": null,
+      "t0": 214.333,
+      "t1": 216.633,
+      "dur": 2.3
+    },
+    {
+      "slide_idx": 102,
+      "beat": "s10_fake",
+      "shot": 86,
+      "badge": "S10 · 镜088",
+      "motion": null,
+      "t0": 216.633,
+      "t1": 220.533,
+      "dur": 3.9
+    },
+    {
+      "slide_idx": 103,
+      "beat": "s10_yell",
+      "shot": 87,
+      "badge": "S10 · 镜089",
+      "motion": null,
+      "t0": 220.533,
+      "t1": 221.767,
+      "dur": 1.233
+    },
+    {
+      "slide_idx": 104,
+      "beat": "s10_yell",
+      "shot": 88,
+      "badge": "S10 · 镜090",
+      "motion": null,
+      "t0": 221.767,
+      "t1": 225.167,
+      "dur": 3.4
+    },
+    {
+      "slide_idx": 105,
+      "beat": "s10_yell",
+      "shot": 89,
+      "badge": "S10 · 镜091",
+      "motion": null,
+      "t0": 225.167,
+      "t1": 226.633,
+      "dur": 1.467
+    },
+    {
+      "slide_idx": 106,
+      "beat": "s10_red0",
+      "shot": 90,
+      "badge": "S10 · 镜092",
+      "motion": "in_soft",
+      "t0": 226.633,
+      "t1": 229.633,
+      "dur": 3.0
+    },
+    {
+      "slide_idx": 107,
+      "beat": "s10_red0",
+      "shot": 91,
+      "badge": "S10 · 镜093",
+      "motion": "in_soft",
+      "t0": 229.633,
+      "t1": 232.133,
+      "dur": 2.5
+    },
+    {
+      "slide_idx": 108,
+      "beat": "s10_sry",
+      "shot": 92,
+      "badge": "S10 · 镜094",
+      "motion": "in_soft",
+      "t0": 232.133,
+      "t1": 238.333,
+      "dur": 6.2
+    },
+    {
+      "slide_idx": 109,
+      "beat": "s10_hug",
+      "shot": 93,
+      "badge": "S10 · 镜095",
+      "motion": "in_soft",
+      "t0": 238.333,
+      "t1": 241.433,
+      "dur": 3.1
+    },
+    {
+      "slide_idx": 110,
+      "beat": "s11_bed",
+      "shot": 94,
+      "badge": "S11 · 镜096",
+      "motion": null,
+      "t0": 241.433,
+      "t1": 242.933,
+      "dur": 1.5
+    },
+    {
+      "slide_idx": 111,
+      "beat": "s11_bed",
+      "shot": 95,
+      "badge": "S11 · 镜097",
+      "motion": null,
+      "t0": 242.933,
+      "t1": 245.033,
+      "dur": 2.1
+    },
+    {
+      "slide_idx": 112,
+      "beat": "s11_grf",
+      "shot": "v4_096_grief_empty_bed",
+      "badge": "S11 · 镜098",
+      "motion": "in_soft",
+      "t0": 245.033,
+      "t1": 248.333,
+      "dur": 3.3
+    },
+    {
+      "slide_idx": 113,
+      "beat": "s11_grf",
+      "shot": 96,
+      "badge": "S11 · 镜099",
+      "motion": null,
+      "t0": 248.333,
+      "t1": 249.733,
+      "dur": 1.4
+    },
+    {
+      "slide_idx": 114,
+      "beat": "s11_st1",
+      "shot": 97,
+      "badge": "S11 · 镜100",
+      "motion": null,
+      "t0": 249.733,
+      "t1": 252.8,
+      "dur": 3.067
+    },
+    {
+      "slide_idx": 115,
+      "beat": "s11_ctr",
+      "shot": "v5_102_bed_vs_yellow1_contrast",
+      "badge": "S11 · 镜101",
+      "motion": "out_med",
+      "t0": 252.8,
+      "t1": 256.4,
+      "dur": 3.6
+    },
+    {
+      "slide_idx": 116,
+      "beat": "s11_tod",
+      "shot": 99,
+      "badge": "S11 · 镜102",
+      "motion": null,
+      "t0": 256.4,
+      "t1": 258.867,
+      "dur": 2.467
+    },
+    {
+      "slide_idx": 117,
+      "beat": "s11_tod",
+      "shot": 100,
+      "badge": "S11 · 镜103",
+      "motion": "out_soft",
+      "t0": 258.867,
+      "t1": 262.867,
+      "dur": 4.0
+    },
+    {
+      "slide_idx": 118,
+      "beat": "s12_eat",
+      "shot": 101,
+      "badge": "S12 · 镜104",
+      "motion": null,
+      "t0": 262.867,
+      "t1": 265.633,
+      "dur": 2.767
+    },
+    {
+      "slide_idx": 119,
+      "beat": "s12_echo",
+      "shot": 102,
+      "badge": "S12 · 镜105",
+      "motion": "in_soft",
+      "t0": 265.633,
+      "t1": 270.667,
+      "dur": 5.033
+    },
+    {
+      "slide_idx": 120,
+      "beat": "s12_chr",
+      "shot": 103,
+      "badge": "S12 · 镜106",
+      "motion": "in_soft",
+      "t0": 270.667,
+      "t1": 273.433,
+      "dur": 2.767
+    },
+    {
+      "slide_idx": 121,
+      "beat": "s12_chr",
+      "shot": "v5_108_monster_approach_chair",
+      "badge": "S12 · 镜107",
+      "motion": null,
+      "t0": 273.433,
+      "t1": 275.733,
+      "dur": 2.3
+    },
+    {
+      "slide_idx": 122,
+      "beat": "s12_chr",
+      "shot": "v5_109_monster_standing_opposite",
+      "badge": "S12 · 镜108",
+      "motion": null,
+      "t0": 275.733,
+      "t1": 277.7,
+      "dur": 1.967
+    },
+    {
+      "slide_idx": 123,
+      "beat": "s12_chr",
+      "shot": 106,
+      "badge": "S12 · 镜109",
+      "motion": null,
+      "t0": 277.7,
+      "t1": 278.533,
+      "dur": 0.833
+    },
+    {
+      "slide_idx": 124,
+      "beat": "s12_rush",
+      "shot": 28,
+      "badge": "回闪 · 镜110 妈妈微瞟“4”",
+      "motion": null,
+      "t0": 278.533,
+      "t1": 279.067,
+      "dur": 0.533
+    },
+    {
+      "slide_idx": 125,
+      "beat": "s12_rush",
+      "shot": 35,
+      "badge": "回闪 · 镜111 窗外早已驻足",
+      "motion": null,
+      "t0": 279.067,
+      "t1": 279.533,
+      "dur": 0.467
+    },
+    {
+      "slide_idx": 126,
+      "beat": "s12_rush",
+      "shot": "v4_047_home_window_look",
+      "badge": "回闪 · 镜112 全镇减1唯我不变",
+      "motion": null,
+      "t0": 279.533,
+      "t1": 279.967,
+      "dur": 0.433
+    },
+    {
+      "slide_idx": 127,
+      "beat": "s12_rush",
+      "shot": 52,
+      "badge": "回闪 · 镜113 每晚窗外凝视",
+      "motion": null,
+      "t0": 279.967,
+      "t1": 280.333,
+      "dur": 0.367
+    },
+    {
+      "slide_idx": 128,
+      "beat": "s12_rush",
+      "shot": "v5_102_bed_vs_yellow1_contrast",
+      "badge": "回闪 · 镜114 空床与亮黄“1”",
+      "motion": null,
+      "t0": 280.333,
+      "t1": 280.633,
+      "dur": 0.3
+    },
+    {
+      "slide_idx": 129,
+      "beat": "s12_rush",
+      "shot": 100,
+      "badge": "回闪 · 镜115 空城仍亮“1”",
+      "motion": null,
+      "t0": 280.633,
+      "t1": 280.9,
+      "dur": 0.267
+    },
+    {
+      "slide_idx": 130,
+      "beat": "s12_rush",
+      "shot": "v4_027_enjoy_meatball",
+      "badge": "回闪 · 镜116 最喜欢的留最后",
+      "motion": null,
+      "t0": 280.9,
+      "t1": 281.133,
+      "dur": 0.233
+    },
+    {
+      "slide_idx": 131,
+      "beat": "s12_rush",
+      "shot": 102,
+      "badge": "回闪 · 镜117 孤碗最后肉丸",
+      "motion": null,
+      "t0": 281.133,
+      "t1": 281.333,
+      "dur": 0.2
+    },
+    {
+      "slide_idx": 132,
+      "beat": "s12_rush",
+      "shot": "v5_108_monster_approach_chair",
+      "badge": "回闪 · 镜118 暗影拉开木椅",
+      "motion": null,
+      "t0": 281.333,
+      "t1": 281.533,
+      "dur": 0.2
+    },
+    {
+      "slide_idx": 133,
+      "beat": "s12_mon",
+      "shot": "v5_112_monster_seated_smooth",
+      "badge": "S12 · 镜119",
+      "motion": "in_soft",
+      "t0": 281.533,
+      "t1": 284.733,
+      "dur": 3.2
+    },
+    {
+      "slide_idx": 134,
+      "beat": "s12_smil",
+      "shot": "v5_113_monster_smile_smooth",
+      "badge": "S12 · 镜120",
+      "motion": "in_med",
+      "t0": 284.733,
+      "t1": 287.433,
+      "dur": 2.7
+    },
+    {
+      "slide_idx": 135,
+      "beat": "blk_hold",
+      "shot": "black",
+      "badge": null,
+      "motion": null,
+      "t0": 287.433,
+      "t1": 288.533,
+      "dur": 1.1
+    },
+    {
+      "slide_idx": 136,
+      "beat": "end",
+      "shot": "end",
+      "badge": null,
+      "motion": null,
+      "t0": 288.533,
+      "t1": 290.933,
+      "dur": 2.4
+    }
+  ]
+}

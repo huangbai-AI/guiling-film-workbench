@@ -5,6 +5,7 @@ build_cinema_v2/
 build_cinema_v3/
 build_cinema_v4/
 build_cinema_v5/
+build_cinema_v6/
 
 # Local runtime review state & system caches
 review_state.json

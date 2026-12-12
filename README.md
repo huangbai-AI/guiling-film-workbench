@@ -6,7 +6,7 @@
 
 ## 快速启动本地审片工作台
 
-只需本地装有 Python 3，克隆仓库后一条命令即可启动**极简五列分镜批改工作台**（`截图` / `台词` / `画面描述` / `更精细的提示词（默认收起）` / `备注与批改`，支持直接改词、改画面描述、按需展开精细提示词、自动保存与一键导出批改结果；顶部亦可跳转播放 v5 最新成片或打开 `workbench_full.html` 完整配乐/资产视图）：
+只需本地装有 Python 3，克隆仓库后一条命令即可启动**极简五列分镜批改工作台**（`截图` / `台词` / `画面描述` / `更精细的提示词（默认收起）` / `备注与批改`，支持直接改词、改画面描述、按需展开精细提示词、自动保存与一键导出批改结果；顶部亦可跳转播放 v6 最新电影节奏呼吸版或打开 `workbench_full.html` 完整配乐/资产视图）：
 
 ```bash
 git clone https://github.com/huangbai-AI/guiling-film-workbench.git
@@ -20,11 +20,12 @@ python3 server.py --port 8800
 
 ## 核心成片与版本演进
 
-仓库内置六版静态分镜演示视频，完整记录从初版粗分镜到 v5 精修导演版的叙事、配音、转场与惊悚高潮演进：
+仓库内置七版静态分镜演示视频，完整记录从初版粗分镜到 v6 电影节奏呼吸版的叙事、画面、声音与剪辑节奏演进：
 
 | 版本 | 文件 | 时长 | 特点说明 |
 |---|---|---:|---|
-| **v5 最新精修导演版（推荐）** | [`guiling_cinema_v5.mp4`](./guiling_cinema_v5.mp4) | 4 分 29 秒 | **16 处最新审片批改全面落地 · 120 镜表片合一**：重画 9 张关键新镜（S03 丰盛吃饭过程＋剩盘留肉丸、全片统一彻底无毛纯黑浓墨暗影怪物、S11 妈妈空床与头顶亮黄“1”无台词视觉反差、S12 删除空椅与“87”穿帮改为无毛怪物直接走近拉椅落座）；新增 S03→S04 跨场旁白 J-Cut；删除冗余老花镜空镜与说教台词；重录 6 条精准停顿与口语化台词；终局 **9 镜伏笔快切全部独立进入分镜表（镜 110–118）**！ |
+| **v6 最新电影节奏呼吸版（推荐）** | [`guiling_cinema_v6.mp4`](./guiling_cinema_v6.mp4) | 4 分 51 秒 | **全面重构停顿、呼吸感与快慢反差（120 镜 / 137 次切换）**：打破匀速切图，食堂浮夸快切骤停冷寂、邓恩红 0 定格与 3.2s 穿窗慢拉、室内 0.95s 沉静缓冲、广场 0.7s 急促乱切、西奥 3.3s 死寂咽口水、客厅红 0 整整 5.5s 无声窒息、空床 vs 亮黄“1”3.6s 无台词硬扛、放勺 2.75s 冻结毫秒卡死拖椅、9 镜指数加速快切（0.55s→0.18s）、怪物端坐 3.2s 耳鸣定格与微笑 2.7s 慢逼近刀切 1.1s 纯黑静默；22 处核心长镜配克制缓慢推拉！ |
+| **v5 120 镜表片合一对照版** | [`guiling_cinema_v5.mp4`](./guiling_cinema_v5.mp4) | 4 分 29 秒 | 16 处批改落地版（重画 9 镜统一无毛纯黑怪物、丰盛吃饭与剩盘过程、空床反差、删“87”空椅、9 镜显式快切入表）。 |
 | **v4 导演重构版** | [`guiling_cinema_v4.mp4`](./guiling_cinema_v4.mp4) | 4 分 38 秒 | 65 处审片批改落地版（113 镜、11 处 J-Cut/L-Cut 转场、4 轨新增拟音、怪物微笑终局）。 |
 | **v3 惊悚快切对照版** | [`guiling_cinema_v3.mp4`](./guiling_cinema_v3.mp4) | 5 分 21 秒 | 首次加入 10 轨拟音/惊悚音效与终局伏笔加速回闪快切。 |
 | **v2 极简去旁白对照版** | [`guiling_cinema_v2.mp4`](./guiling_cinema_v2.mp4) | 4 分 55 秒 | 极简去旁白实验版（S02–S12 削减约 85% 旁白，验证纯画面与对白质感）。 |
@@ -37,9 +38,9 @@ python3 server.py --port 8800
 
 协作者或新对话中的 AI Agent 可直接阅读以下文档快速同步全部背景与决策：
 
-- **[《归零》完整电影剧本（v5 TXT 纯文本定稿）](./docs/《归零》完整电影剧本.txt)**：按最新 v5 12 场 / 120 镜精修导演版整理的完整文学剧本（含逐镜动作、对白、极简旁白、跨场 J-Cut、空床视觉反差留白与 9 镜显式伏笔快切）。
-- **[全片 120 镜总控进度表（v5）](./docs/production_master_plan.md)**：26 项 2K 设定资产清单、12 场戏 120 镜分镜总控、怪物无毛暗影设定铁律与 22 轨声音方案。
-- **[v5 精确时间轴数据](./docs/timeline_v5.json)**（及 [v4](./docs/timeline_v4.json) / [v3](./docs/timeline_v3.json) 历史时间轴）：逐镜精确到帧（30fps）的起止时间、J-Cut 声画偏移与 9 镜回闪快切编排。
+- **[《归零》完整电影剧本（v6 TXT 纯文本定稿）](./docs/《归零》完整电影剧本.txt)**：按最新 v6 12 场 / 120 镜节奏呼吸版整理的完整文学剧本（含逐镜精确时长、呼吸停顿与声画提示）。
+- **[全片 120 镜总控进度表（v6）](./docs/production_master_plan.md)**：26 项 2K 设定资产清单、12 场戏 120 镜节奏呼吸总控、怪物无毛暗影铁律与 22 轨声音方案。
+- **[v6 精确时间轴数据](./docs/timeline_v6.json)**（及 [v5](./docs/timeline_v5.json) / [v4](./docs/timeline_v4.json) / [v3](./docs/timeline_v3.json) 历史时间轴）：逐镜精确到帧（30fps）的起止时间、缓慢推拉标记与指数快切编排。
 - **[完整创作对话记录（Markdown 顺读版）](./docs/conversation_history.md)**：按时间线完整收录从选定方向 1 启动、重写剧本、资产建库、粗/精细分镜到多轮审片迭代的完整记录（已脱敏）。
 - **[结构化对话执行日志（JSONL）](./docs/conversation_transcript_sanitized.jsonl)**：完整结构化对话与工具执行轨迹（已脱敏内部文档链接与本机路径）。
 - **[早期脚本与分镜策划初稿](./docs/drafts/)**：方向 1 口播脚本初稿、初版 24 镜剧本与 45 秒段落切分策划。
@@ -50,38 +51,34 @@ python3 server.py --port 8800
 
 ```text
 guiling-film-workbench/
-├── index.html                      # 极简五列分镜批改工作台（顶部可跳转播放 v5 成片）
+├── index.html                      # 极简五列分镜批改工作台（顶部直连 v6 最新成片）
 ├── workbench_full.html             # 完整多标签视图（含 26 项设定资产与 22 轨音频试听）
 ├── app.js / styles.css / server.py # 工作台前端逻辑、样式与本地保存服务
-├── data.js                         # 120 镜 v5 完整数据（含逐镜【原生音效】视频生成提示词）
-├── guiling_cinema_v5.mp4           # 最新 v5 精修导演版静态电影成片（4 分 29 秒）
-├── guiling_cinema_v4.mp4           # v4 导演重构版对照视频
-├── guiling_cinema_v3.mp4           # v3 惊悚快切对照版
-├── guiling_cinema_v2.mp4           # v2 极简去旁白对照版
-├── guiling_fine_v1.mp4             # v1 完整旁白精细版
-├── guiling_rough_v1.mp4            # 首轮粗分镜版
-├── build_guiling_cinema_v5.py      # v5 静态电影合成脚本（支持真 J-Cut 与片段缓存）
-├── sync_v5_project.py              # 将 v5 时间轴、120 镜与 22 轨音频同步至 data.js 与剧本 TXT
+├── data.js                         # 120 镜 v6 完整数据（含校准后精准时长与【原生音效】提示词）
+├── guiling_cinema_v6.mp4           # 最新 v6 电影节奏呼吸版静态电影成片（4 分 51 秒）
+├── guiling_cinema_v5.mp4 / v4 / v3 / v2 / fine_v1 / rough_v1  # 历史版本对照视频
+├── build_guiling_cinema_v6.py      # v6 电影节奏版合成脚本（支持并行分段编码与 2x 超采样微推拉）
+├── sync_v6_project.py              # 将 v6 节奏时长与备注同步至 data.js 与剧本 TXT
 ├── gen_v5_frames.py / gen_v5_audio.py / gen_*.py  # 资产、分镜、配音、配乐与拟音生成脚本
 ├── assets/
 │   ├── char_scene/                 # 7 位核心角色设定图 ＋ 14 张空场景图 ＋ SC03 食堂空间锚点图
 │   ├── props/                      # 4 项核心道具 2K 特写图（肉丸汤碗、老花镜、曲奇盒、实木椅腿）
-│   ├── frames_v5/ frames_v4/ frames_fine/ # 9 张 v5 精修新镜 ＋ 14 张 v4 关键镜 ＋ 108 张基础分镜图
+│   ├── frames_v5/ frames_v4/ frames_fine/ # 全片 120 镜 4:3 分镜单图资产
 │   ├── bgm/                        # 8 首分段定制纯器乐电影配乐（含 BGM08 惊悚快切高潮）
 │   ├── sfx/                        # 14 轨电影拟音与惊悚音效（Seed Audio 1.5）
 │   └── vo/ vo_fine/ vo_cinema/ vo_v4/ vo_v5/ # S01 原片 24s 原声 ＋ 全部多角色对白与衔接旁白
-└── docs/                           # 完整 v5 剧本、协作对话记录、总控进度表与时间轴
+└── docs/                           # 完整 v6 剧本、协作对话记录、总控进度表与时间轴
 ```
 
 ---
 
 ## 重新合成静态成片（可选）
 
-如果修改了 `build_guiling_cinema_v5.py` 中的节奏、台词或配乐落点，可在安装 `ffmpeg` 与 `Pillow` 后本地重新生成并同步工作台（支持片段缓存，仅改动段重新编码）：
+如果修改了 `build_guiling_cinema_v6.py` 中的停顿时长、推拉镜或配乐落点，可在安装 `ffmpeg` 与 `Pillow` 后本地重新生成并同步工作台（支持片段缓存与并行编码）：
 
 ```bash
-python3 build_guiling_cinema_v5.py
-python3 sync_v5_project.py
+python3 build_guiling_cinema_v6.py
+python3 sync_v6_project.py
 ```
 
 ---
